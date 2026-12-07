@@ -1,0 +1,38 @@
+# Dependencias
+node_modules/
+__pycache__/
+*.pyc
+
+# Modelo de transcricao (~2 GB - baixa sozinho na primeira vez)
+modelos/
+
+# Videos e arquivos gerados - nunca sobem pro repositorio
+baixados/
+saida/
+trabalho/
+
+# Instalador: downloads, pasta montada e o .exe gerado (node instalador/montar.js)
+instalador/cache/
+instalador/montagem/
+instalador/dist/
+
+# Segredos e backend privado do Pro
+.env
+*.key
+servidor-pro/
+git-rev.json
+
+# Backups locais
+*.antigo
+*.bak
+
+# Lixo do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Fontes proprietarias locais na raiz ficam so no PC (as abertas SIL OFL ficam em src/fontes/)
+/fontes/
+
+# Python so do programa (o instalar.bat cria)
+ambiente/
